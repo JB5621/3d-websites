@@ -1,0 +1,88 @@
+# Build hero section
+
+Build a cinematic, realistic luxury private jet hero section using the attached GLB aircraft model. Use Runable’s managed mode and supported project structure so the website can be maintained and deployed within Runable. Avoid the compatibility issue shown in the attached error screenshot.
+
+Aircraft and environment
+Load the supplied GLB directly, preserving its geometry, proportions, and materials. Use the attached jet images only as references for the cloud environment, atmosphere, and lighting.
+
+Create a dark, three-dimensional gray cloud environment around the aircraft, with layered depth, soft volumetric lighting, atmospheric haze, and convincing parallax. Keep the distant environment nearly black while softly illuminating the jet and nearby clouds. Use restrained highlights to reveal the fuselage, wings, and engines without washing out the dark mood.
+
+The jet must fly steadily straight forward with a level nose and stable heading. Add only extremely subtle flight vibration and gentle floating motion. Avoid circling, strong banking, or noticeable sideways and vertical movement. Move clouds past the aircraft to convey continuous forward travel, recycling the environment seamlessly without visible resets. This ambient flight continues while the camera is waiting between transitions.
+
+Five scroll-triggered camera transitions
+Create a staged camera experience: one deliberate scroll gesture triggers one complete, smoothly timed camera movement, which finishes automatically even after scrolling stops. The camera then holds its new angle until the next gesture. Do not tie camera movement directly to scroll distance.
+
+Begin with a dramatic front three-quarter view, then use five forward scroll gestures to complete these transitions:
+
+Pull back and arc gently into a full side profile, revealing the aircraft’s silhouette.
+
+Rise into an elevated three-quarter view showing the wings and upper fuselage.
+
+Sweep down toward a close view of the cockpit and forward cabin windows.
+
+Glide along the fuselage toward a detailed engine and wing view.
+
+Orbit around the tail and pull out into a wide rear three-quarter view as the jet continues forward into the clouds.
+
+Connect the views with curved camera paths, smooth acceleration and deceleration, and coordinated camera targets. Keep the jet stable; the camera creates the changing perspectives. Allow roughly 2–3 seconds per transition. Prevent clipping through the model and keep the horizon steady.
+
+Lock input during each transition and discard residual trackpad or mouse-wheel momentum so one gesture cannot skip multiple stages. Require a fresh gesture after settling. Scrolling upward reverses one stage. Support equivalent touch swipes and keyboard navigation. Keep this entire experience within one full-screen hero, with a subtle five-step progress indicator.
+
+Design and audio
+Add minimal premium navigation, elegant typography, a concise headline, and an “Explore the Jet” button that starts the first transition. Reveal short, tasteful text at selected camera stops, keeping the aircraft unobstructed. Create only the hero section.
+
+Use Runable’s available audio tools to generate an original, seamless cinematic ambient soundtrack: deep atmospheric tones, restrained suspense, soft wind, and a subtle jet-engine hum. Add gentle transition whooshes synchronized with camera movement. Keep audio quiet and refined, with an obvious sound toggle; begin playback after the visitor explicitly enables sound.
+
+Include a polished loading experience, responsive camera framing, optimized clouds and rendering, and a reduced-motion option. Build and run the complete implementation, inspect the preview, and resolve loading, rendering, input, audio, and deployment issues. Verify that exactly five deliberate forward scroll gestures complete all five camera transitions, with a stable pause between each.
+
+# Complete the website
+
+Complete the existing luxury private jet website by creating the Aircraft, Charter, Ownership, and Contact sections, followed by a polished footer. Preserve the completed hero and its animations. Continue using Runable’s supported managed project structure so the entire website remains editable and deployable.
+
+Maintain our dark atmosphere, charcoal clouds, metallic surfaces, warm amber accents, elegant typography, and cinematic realism. Follow the motion and layout descriptions below to create the remaining sections.
+
+**1. Aircraft — interactive fleet showcase**
+
+Create a vertical video-card reel with a large heading on the left, a vertically moving column of aircraft video cards in the center, and synchronized descriptions on the right. As visitors scroll through this section, move the cards upward through a central focal point. Keep the active card bright, full-sized, and prominent while neighboring cards remain partially visible above and below, darkened and scaled down to create depth.
+
+Keep the heading and description areas in place while the reel progresses. Synchronize each card change with masked text reveals and a numbered progress indicator. Use smooth easing, support reverse scrolling, and release the section naturally after the final card.
+
+Create five distinct fictional private jet concepts with different silhouettes and finishes: obsidian black, pearl white, brushed silver, deep navy, and champagne bronze. Give each a short name and concise positioning statement without inventing real manufacturer specifications. Each card should contain a seamless video loop of roughly three seconds showing steady flight, a subtle camera glide, or a refined aircraft detail.
+
+On hover, gently tilt the card toward the pointer, lift it slightly, and reveal a restrained metallic edge highlight. Add a quiet, short sound cue when sound is enabled. Clicking a card opens an accessible detail overlay with its video and description.
+
+**2. Charter — cinematic flight experience**
+
+Create a large cinematic video panel. As it enters the viewport, smoothly expand it from an inset rounded frame into a nearly full-width experience, gradually reducing the corner radius. Add subtle parallax within the video and a restrained headline reveal.
+
+Generate an original 5–10-second video showing a premium private jet flying steadily through dark gray clouds. Include realistic reflections, softly illuminated nearby clouds, and a slow cinematic camera move. Maintain consistent aircraft geometry throughout, with no morphing, abrupt cuts, or exaggerated banking. Make the beginning and ending compatible for seamless looping.
+
+Overlay a concise charter headline, supporting copy, and a “Request a Flight” CTA linking to Contact. Beneath it, add a compact list of charter benefits separated by fine horizontal lines. Display our existing GLB jet from above in a dedicated area beside the list. Let it glide gently along the list as visitors scroll, with subtle changes in lighting and perspective while keeping the text readable.
+
+**3. Ownership — floating video-card carousel**
+
+Create a premium aviation carousel with floating video cards arranged along a shallow three-dimensional arc. Place one larger, upright active card in the center. Position neighboring cards lower and farther to either side, angled in perspective and receding into depth.
+
+When switching cards, move the entire arrangement smoothly along the arc: the incoming card rises, enlarges, and straightens into the central position while the outgoing card shrinks, tilts, and moves toward the side. Coordinate translation, rotation, and scaling to create a continuous flowing motion.
+
+Provide arrow controls, keyboard support, and touch swipes. Include short looping videos featuring contrasting aircraft designs, cabin craftsmanship, and exterior details. Pair the active card with a synchronized ownership-focused headline and a “Discuss Ownership” CTA.
+
+Add restrained pointer-responsive tilt and a soft hover sound. Keep motion deliberate and polished, with clear spacing and readable content.
+
+**4. Contact and footer**
+
+Create a spacious contact section over subtly drifting dark clouds, with the headline “Your Next Chapter Begins Above.” Include name, email, interest selection—Charter, Ownership, or General Inquiry—and a message field. Add clear validation and connect submissions to an available supported backend; never display a success message unless the submission actually succeeds.
+
+Finish with a refined footer containing the existing brand, section navigation, contact information where available, copyright, a sound toggle, and a back-to-top control. Keep branding consistent with the hero.
+
+**Asset generation**
+
+Use the available GPT Image 2.5 image-generation and Seedance 2.5 video-generation tools inside Runable to create and integrate the required assets. Generate consistent still references first where useful, then animate them. Prioritize video: one 5–10-second feature loop and approximately five to seven reusable three-second card loops. Use appropriate framing for each placement and preserve aircraft proportions, wings, engines, windows, and materials across frames.
+
+Generate subtle hover and transition sounds that complement the existing soundtrack. Respect the website’s global sound setting and require user activation before audio playback. Prevent overlapping or repeatedly triggered hover sounds.
+
+**Integration and quality**
+
+Make the transition from the hero into the new sections seamless: after its final camera stage, release scrolling into the page; restore hero controls appropriately when returning. Keep section-specific scroll interactions confined to their own areas and avoid trapping navigation.
+
+Optimize videos for the web with poster images, muted inline playback, lazy loading, and playback only when visible. Adapt layouts and effects for mobile, support reduced motion, and keep text accessible. Build the complete experience, inspect it at desktop and mobile sizes, and fix visual, loading, interaction, and deployment issues before finishing.
